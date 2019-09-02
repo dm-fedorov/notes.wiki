@@ -61,13 +61,15 @@ Your Guide to the Python Print Function: https://realpython.com/python-print/
 Как в Яндексе используют PyTest и другие фреймворки для функционального тестирования: https://habr.com/ru/company/yandex/blog/242795/
 
 
-
+TensorFlow: https://habr.com/ru/post/465745/
 
 Объектно-ориентированное программирование в Java и Python: сходства и отличия: https://habr.com/ru/post/455796/
 
 ! Введение в машинное обучение: https://habr.com/ru/post/453558/
 
-Let’s Build A Simple Interpreter. Part 1: https://ruslanspivak.com/lsbasi-part1/
+Let’s Build A Simple Interpreter. 
+Part 1: https://ruslanspivak.com/lsbasi-part1/
+17: https://ruslanspivak.com/lsbasi-part17/
 
 Let’s Build A Web Server. Part 1: https://ruslanspivak.com/lsbaws-part1/
 
@@ -129,7 +131,8 @@ Contribute to CPython, Дмитрий Алимов / PiterPy Meetup #4 https://w
 
 про Flask https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world
 
-
+Видео про Python (Челябинск):
+https://www.youtube.com/channel/UCpMh_XSn7yGPabFBYzY5hKg/videos
 
 
 
